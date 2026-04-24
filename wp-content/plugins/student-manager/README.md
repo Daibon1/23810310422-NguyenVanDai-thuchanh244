@@ -11,3 +11,5 @@
 3. Dùng shortcode [danh_sach_sinh_vien]
 
 ## Screenshot
+<img width="1366" height="768" alt="thuchanh244" src="https://github.com/user-attachments/assets/146903f9-9ecd-4650-8379-959f6d362adf" />
+
